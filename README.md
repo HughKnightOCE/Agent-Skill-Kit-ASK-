@@ -13,33 +13,34 @@
 
 ## 🚀 Today's Agent Intelligence
 
-> **Last Updated:** November 27, 2026
+> **Last Updated:** November 28, 2026
 
 ### 📊 Top 5 Trending Tech Stories
 
-**#1. Credit card skimming scripts using WebRTC found on popular shopping sites**
-- 🔗 [Read on HackerNews](https://www.infohawk.com/news/2026-11-27-black-friday-webrtc-skimmer)
-- 👤 By scanr | 📈 163 points | 💬 94 comments
+**#1. Audible removes download option for purchased audiobooks**
+- 🔗 [Read on HackerNews](https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks)
+- 👤 By DeepLogin | 📈 462 points | 💬 190 comments
 
-**#2. Show HN: bouncemarket – a live prediction market game for a bouncing ball**
-- 🔗 [Read on HackerNews](https://bouncemarket.minhanhday.com/)
-- 👤 By mday404 | 📈 246 points | 💬 74 comments
+**#2. Claude Code sabotage: preliminary benchmarking**
+- 🔗 [Read on HackerNews](https://xinyadu.github.io/blog/claude-code-sabotage.html)
+- 👤 By abedelez | 📈 506 points | 💬 168 comments
 
-**#3. False computer-checked proofs**
-- 🔗 [Read on HackerNews](https://cr.yp.to/proofs/falseccp.html)
-- 👤 By _tk_ | 📈 98 points | 💬 39 comments
+**#3. Physics Breakthrough Simulator**
+- 🔗 [Read on HackerNews](https://pages.ethanmdavidson.com/ai-physics-breakthrough)
+- 👤 By machinerychorus | 📈 81 points | 💬 17 comments
 
-**#4. First images of the impact of DART asteroid deflection experiment**
-- 🔗 [Read on HackerNews](https://arstechnica.com/space/2026/11/europes-hera-mission-returns-to-the-chaotic-scene-of-a-cosmic-smashup/)
-- 👤 By Bender | 📈 126 points | 💬 41 comments
+**#4. GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims**
+- 🔗 [Read on HackerNews](https://malspark.com/blog/malicious-gguf-models-hugging-face/)
+- 👤 By homarp | 📈 139 points | 💬 45 comments
 
-**#5. I'm Scared of AI**
-- 🔗 [Read on HackerNews](https://thesoapbox.email/archive/3)
-- 👤 By mgirkins | 📈 115 points | 💬 112 comments
+**#5. Show HN: Luciole Mono – terminal font designed for legibility**
+- 🔗 [Read on HackerNews](https://scriptor-pro.github.io/luciole-mono/)
+- 👤 By BaudouinVH | 📈 104 points | 💬 39 comments
 
 
 
 > *This section is auto-updated daily with trending tech intelligence.*
+
 
 
 
