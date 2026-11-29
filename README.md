@@ -13,33 +13,34 @@
 
 ## 🚀 Today's Agent Intelligence
 
-> **Last Updated:** November 28, 2026
+> **Last Updated:** November 29, 2026
 
 ### 📊 Top 5 Trending Tech Stories
 
-**#1. Audible removes download option for purchased audiobooks**
-- 🔗 [Read on HackerNews](https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks)
-- 👤 By DeepLogin | 📈 462 points | 💬 190 comments
+**#1. Claude can directly insert backdoors in VLMs using weight-space programming**
+- 🔗 [Read on HackerNews](https://arxiv.org/abs/2611.27425)
+- 👤 By hvp1621 | 📈 28 points | 💬 0 comments
 
-**#2. Claude Code sabotage: preliminary benchmarking**
-- 🔗 [Read on HackerNews](https://xinyadu.github.io/blog/claude-code-sabotage.html)
-- 👤 By abedelez | 📈 506 points | 💬 168 comments
+**#2. Google Antigravity ACP using "custom-agent" consumes 4x quota per token**
+- 🔗 [Read on HackerNews](https://github.com/google-antigravity/antigravity-cli/issues/1890)
+- 👤 By bloopernova | 📈 453 points | 💬 221 comments
 
-**#3. Physics Breakthrough Simulator**
-- 🔗 [Read on HackerNews](https://pages.ethanmdavidson.com/ai-physics-breakthrough)
-- 👤 By machinerychorus | 📈 81 points | 💬 17 comments
+**#3. Your family should have a shared two-factor authentication code**
+- 🔗 [Read on HackerNews](https://shkspr.mobi/blog/2026/11/your-family-should-have-a-shared-two-factor-authentication-code/)
+- 👤 By robin_reala | 📈 167 points | 💬 59 comments
 
-**#4. GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims**
-- 🔗 [Read on HackerNews](https://malspark.com/blog/malicious-gguf-models-hugging-face/)
-- 👤 By homarp | 📈 139 points | 💬 45 comments
+**#4. Perplexity and Cloudflare Decision Models Carry China Bias**
+- 🔗 [Read on HackerNews](https://www.hirundo.io/blog/perplexity-and-cloudflare-decision-models-carry-china-bias)
+- 👤 By mishana4life | 📈 59 points | 💬 42 comments
 
-**#5. Show HN: Luciole Mono – terminal font designed for legibility**
-- 🔗 [Read on HackerNews](https://scriptor-pro.github.io/luciole-mono/)
-- 👤 By BaudouinVH | 📈 104 points | 💬 39 comments
+**#5. Borland's DOS compilers, rebuilt from their own binaries**
+- 🔗 [Read on HackerNews](https://github.com/abedegno/borland-reborn)
+- 👤 By frostbyte7 | 📈 117 points | 💬 36 comments
 
 
 
 > *This section is auto-updated daily with trending tech intelligence.*
+
 
 
 
