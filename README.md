@@ -13,33 +13,34 @@
 
 ## 🚀 Today's Agent Intelligence
 
-> **Last Updated:** November 29, 2026
+> **Last Updated:** November 30, 2026
 
 ### 📊 Top 5 Trending Tech Stories
 
-**#1. Claude can directly insert backdoors in VLMs using weight-space programming**
-- 🔗 [Read on HackerNews](https://arxiv.org/abs/2611.27425)
-- 👤 By hvp1621 | 📈 28 points | 💬 0 comments
+**#1. CrowdGPT – A Collaboratively Trained AI**
+- 🔗 [Read on HackerNews](https://www.crowdgpt.net/)
+- 👤 By Vxtzq | 📈 125 points | 💬 48 comments
 
-**#2. Google Antigravity ACP using "custom-agent" consumes 4x quota per token**
-- 🔗 [Read on HackerNews](https://github.com/google-antigravity/antigravity-cli/issues/1890)
-- 👤 By bloopernova | 📈 453 points | 💬 221 comments
+**#2. Cryptanalytic result from Anthropic: paper title leaked**
+- 🔗 [Read on HackerNews](https://twitter.com/justalexoki/status/2127397764250456277)
+- 👤 By aklein | 📈 414 points | 💬 550 comments
 
-**#3. Your family should have a shared two-factor authentication code**
-- 🔗 [Read on HackerNews](https://shkspr.mobi/blog/2026/11/your-family-should-have-a-shared-two-factor-authentication-code/)
-- 👤 By robin_reala | 📈 167 points | 💬 59 comments
+**#3. Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs**
+- 🔗 [Read on HackerNews](https://github.com/QuixiAI/nvdriver)
+- 👤 By rreyes1979 | 📈 729 points | 💬 380 comments
 
-**#4. Perplexity and Cloudflare Decision Models Carry China Bias**
-- 🔗 [Read on HackerNews](https://www.hirundo.io/blog/perplexity-and-cloudflare-decision-models-carry-china-bias)
-- 👤 By mishana4life | 📈 59 points | 💬 42 comments
+**#4. Quantum Quasi-polynomial algorithms for lattice problems**
+- 🔗 [Read on HackerNews](https://scottaaronson.blog/?p=10405)
+- 👤 By adamkurkiewicz | 📈 83 points | 💬 18 comments
 
-**#5. Borland's DOS compilers, rebuilt from their own binaries**
-- 🔗 [Read on HackerNews](https://github.com/abedegno/borland-reborn)
-- 👤 By frostbyte7 | 📈 117 points | 💬 36 comments
+**#5. Behringer shuts down its German development center after 37 Years**
+- 🔗 [Read on HackerNews](https://synthanatomy.com/2026/11/behringer-shuts-down-its-german-development-center-after-37-years.html)
+- 👤 By mobilio | 📈 145 points | 💬 65 comments
 
 
 
 > *This section is auto-updated daily with trending tech intelligence.*
+
 
 
 
