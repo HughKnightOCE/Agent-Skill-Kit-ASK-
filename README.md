@@ -13,33 +13,34 @@
 
 ## 🚀 Today's Agent Intelligence
 
-> **Last Updated:** November 30, 2026
+> **Last Updated:** December 02, 2026
 
 ### 📊 Top 5 Trending Tech Stories
 
-**#1. CrowdGPT – A Collaboratively Trained AI**
-- 🔗 [Read on HackerNews](https://www.crowdgpt.net/)
-- 👤 By Vxtzq | 📈 125 points | 💬 48 comments
+**#1. Amazon Ergo: A fast, cost-effective open-weights model**
+- 🔗 [Read on HackerNews](https://www.aboutamazon.com/amazon-ergo)
+- 👤 By mtw14 | 📈 1287 points | 💬 526 comments
 
-**#2. Cryptanalytic result from Anthropic: paper title leaked**
-- 🔗 [Read on HackerNews](https://twitter.com/justalexoki/status/2127397764250456277)
-- 👤 By aklein | 📈 414 points | 💬 550 comments
+**#2. TinyGo 0.45.0 Released**
+- 🔗 [Read on HackerNews](https://github.com/tinygo-org/tinygo/releases/tag/v0.45.0)
+- 👤 By iaaan | 📈 73 points | 💬 5 comments
 
-**#3. Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs**
-- 🔗 [Read on HackerNews](https://github.com/QuixiAI/nvdriver)
-- 👤 By rreyes1979 | 📈 729 points | 💬 380 comments
+**#3. Code-driven AI illustrations are more useful than images from image models**
+- 🔗 [Read on HackerNews](https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/)
+- 👤 By gmays | 📈 106 points | 💬 66 comments
 
-**#4. Quantum Quasi-polynomial algorithms for lattice problems**
-- 🔗 [Read on HackerNews](https://scottaaronson.blog/?p=10405)
-- 👤 By adamkurkiewicz | 📈 83 points | 💬 18 comments
+**#4. OpenMono: The open-source mono font**
+- 🔗 [Read on HackerNews](https://openmono.com/)
+- 👤 By hn-aarvin | 📈 92 points | 💬 27 comments
 
-**#5. Behringer shuts down its German development center after 37 Years**
-- 🔗 [Read on HackerNews](https://synthanatomy.com/2026/11/behringer-shuts-down-its-german-development-center-after-37-years.html)
-- 👤 By mobilio | 📈 145 points | 💬 65 comments
+**#5. Cognitive Surrender – Addyosmani.com**
+- 🔗 [Read on HackerNews](https://addyosmani.com/blog/cognitive-surrender/)
+- 👤 By JohnBerryman | 📈 49 points | 💬 19 comments
 
 
 
 > *This section is auto-updated daily with trending tech intelligence.*
+
 
 
 
