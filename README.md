@@ -13,33 +13,34 @@
 
 ## 🚀 Today's Agent Intelligence
 
-> **Last Updated:** December 02, 2026
+> **Last Updated:** December 03, 2026
 
 ### 📊 Top 5 Trending Tech Stories
 
-**#1. Amazon Ergo: A fast, cost-effective open-weights model**
-- 🔗 [Read on HackerNews](https://www.aboutamazon.com/amazon-ergo)
-- 👤 By mtw14 | 📈 1287 points | 💬 526 comments
+**#1. Anatomy of an AI Kill Chain**
+- 🔗 [Read on HackerNews](https://ai-killchain.airwars.org)
+- 👤 By tastyface | 📈 148 points | 💬 78 comments
 
-**#2. TinyGo 0.45.0 Released**
-- 🔗 [Read on HackerNews](https://github.com/tinygo-org/tinygo/releases/tag/v0.45.0)
-- 👤 By iaaan | 📈 73 points | 💬 5 comments
+**#2. NSA advises immediate transition to post-quantum cryptography**
+- 🔗 [Read on HackerNews](https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/)
+- 👤 By intunderflow | 📈 2319 points | 💬 1132 comments
 
-**#3. Code-driven AI illustrations are more useful than images from image models**
-- 🔗 [Read on HackerNews](https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/)
-- 👤 By gmays | 📈 106 points | 💬 66 comments
+**#3. Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth**
+- 🔗 [Read on HackerNews](https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html)
+- 👤 By cpach | 📈 830 points | 💬 181 comments
 
-**#4. OpenMono: The open-source mono font**
-- 🔗 [Read on HackerNews](https://openmono.com/)
-- 👤 By hn-aarvin | 📈 92 points | 💬 27 comments
+**#4. Show HN: misa77 – Up to 3x faster decompression than zstd, with better ratios**
+- 🔗 [Read on HackerNews](https://github.com/welcome-to-the-sunny-side/misa77/tree/main)
+- 👤 By nonadhocproblem | 📈 48 points | 💬 11 comments
 
-**#5. Cognitive Surrender – Addyosmani.com**
-- 🔗 [Read on HackerNews](https://addyosmani.com/blog/cognitive-surrender/)
-- 👤 By JohnBerryman | 📈 49 points | 💬 19 comments
+**#5. What to Make of the NSA Advisory**
+- 🔗 [Read on HackerNews](https://words.filippo.io/nsa-advisory/)
+- 👤 By jvdheyden | 📈 937 points | 💬 272 comments
 
 
 
 > *This section is auto-updated daily with trending tech intelligence.*
+
 
 
 
