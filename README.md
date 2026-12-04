@@ -13,33 +13,34 @@
 
 ## 🚀 Today's Agent Intelligence
 
-> **Last Updated:** December 03, 2026
+> **Last Updated:** December 04, 2026
 
 ### 📊 Top 5 Trending Tech Stories
 
-**#1. Anatomy of an AI Kill Chain**
-- 🔗 [Read on HackerNews](https://ai-killchain.airwars.org)
-- 👤 By tastyface | 📈 148 points | 💬 78 comments
+**#1. Did AI rediscover a cryptographic attack NSA had known since 2015?**
+- 🔗 [Read on HackerNews](https://an.dywa.ng/ecc.html)
+- 👤 By cbeuw | 📈 256 points | 💬 166 comments
 
-**#2. NSA advises immediate transition to post-quantum cryptography**
-- 🔗 [Read on HackerNews](https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/)
-- 👤 By intunderflow | 📈 2319 points | 💬 1132 comments
+**#2. CleanYourTV: Remove Ads and Bloat from Android TV and Google TV**
+- 🔗 [Read on HackerNews](https://cleanyour.tv)
+- 👤 By kls0e | 📈 110 points | 💬 43 comments
 
-**#3. Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth**
-- 🔗 [Read on HackerNews](https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html)
-- 👤 By cpach | 📈 830 points | 💬 181 comments
+**#3. I pen plotted secp256k1 (Bitcoin's elliptic curve)**
+- 🔗 [Read on HackerNews](https://harmonique.one/posts/i-pen-plotted-secp256k1-bitcoin-s-elliptic-curve)
+- 👤 By futurecat | 📈 48 points | 💬 7 comments
 
-**#4. Show HN: misa77 – Up to 3x faster decompression than zstd, with better ratios**
-- 🔗 [Read on HackerNews](https://github.com/welcome-to-the-sunny-side/misa77/tree/main)
-- 👤 By nonadhocproblem | 📈 48 points | 💬 11 comments
+**#4. Wax: A User-Friendly Syntax for WebAssembly**
+- 🔗 [Read on HackerNews](https://tarides.com/blog/2026-11-26-wax/)
+- 👤 By theanonymousone | 📈 84 points | 💬 20 comments
 
-**#5. What to Make of the NSA Advisory**
-- 🔗 [Read on HackerNews](https://words.filippo.io/nsa-advisory/)
-- 👤 By jvdheyden | 📈 937 points | 💬 272 comments
+**#5. Icewind Dale**
+- 🔗 [Read on HackerNews](https://www.filfre.net/2026/12/icewind-dale/)
+- 👤 By doppp | 📈 20 points | 💬 7 comments
 
 
 
 > *This section is auto-updated daily with trending tech intelligence.*
+
 
 
 
