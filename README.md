@@ -13,33 +13,34 @@
 
 ## 🚀 Today's Agent Intelligence
 
-> **Last Updated:** December 04, 2026
+> **Last Updated:** December 05, 2026
 
 ### 📊 Top 5 Trending Tech Stories
 
-**#1. Did AI rediscover a cryptographic attack NSA had known since 2015?**
-- 🔗 [Read on HackerNews](https://an.dywa.ng/ecc.html)
-- 👤 By cbeuw | 📈 256 points | 💬 166 comments
+**#1. OpenSSH: "switch default key type generated to ECDSA NISTP384"**
+- 🔗 [Read on HackerNews](https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8)
+- 👤 By throw0101d | 📈 308 points | 💬 140 comments
 
-**#2. CleanYourTV: Remove Ads and Bloat from Android TV and Google TV**
-- 🔗 [Read on HackerNews](https://cleanyour.tv)
-- 👤 By kls0e | 📈 110 points | 💬 43 comments
+**#2. Mistral Vibe: The coding agent for chonky codebases**
+- 🔗 [Read on HackerNews](https://mistral.ai/products/vibe/)
+- 👤 By doener | 📈 75 points | 💬 26 comments
 
-**#3. I pen plotted secp256k1 (Bitcoin's elliptic curve)**
-- 🔗 [Read on HackerNews](https://harmonique.one/posts/i-pen-plotted-secp256k1-bitcoin-s-elliptic-curve)
-- 👤 By futurecat | 📈 48 points | 💬 7 comments
+**#3. Google Play Integrity locks out alternative operating systems**
+- 🔗 [Read on HackerNews](https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems)
+- 👤 By DeepLogin | 📈 606 points | 💬 270 comments
 
-**#4. Wax: A User-Friendly Syntax for WebAssembly**
-- 🔗 [Read on HackerNews](https://tarides.com/blog/2026-11-26-wax/)
-- 👤 By theanonymousone | 📈 84 points | 💬 20 comments
+**#4. Joint statement from OpenAI and Anthropic on recent advances in cryptography**
+- 🔗 [Read on HackerNews](https://openai.com/index/joint-statement-recent-advances-cryptography/)
+- 👤 By robbiet480 | 📈 64 points | 💬 34 comments
 
-**#5. Icewind Dale**
-- 🔗 [Read on HackerNews](https://www.filfre.net/2026/12/icewind-dale/)
-- 👤 By doppp | 📈 20 points | 💬 7 comments
+**#5. OpenEMR Electronic Health Record Platform Under Siege**
+- 🔗 [Read on HackerNews](https://www.vulncheck.com/blog/openemr-under-siege)
+- 👤 By ersinesen | 📈 78 points | 💬 17 comments
 
 
 
 > *This section is auto-updated daily with trending tech intelligence.*
+
 
 
 
