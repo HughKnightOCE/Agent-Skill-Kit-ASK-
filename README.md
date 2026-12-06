@@ -13,33 +13,34 @@
 
 ## 🚀 Today's Agent Intelligence
 
-> **Last Updated:** December 05, 2026
+> **Last Updated:** December 06, 2026
 
 ### 📊 Top 5 Trending Tech Stories
 
-**#1. OpenSSH: "switch default key type generated to ECDSA NISTP384"**
-- 🔗 [Read on HackerNews](https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8)
-- 👤 By throw0101d | 📈 308 points | 💬 140 comments
+**#1. Tencent solves 65 unsolved math problems with open-weight models and traces**
+- 🔗 [Read on HackerNews](https://hy.tencent.ai/research/hymath?langVersion=en)
+- 👤 By iamjs | 📈 332 points | 💬 81 comments
 
-**#2. Mistral Vibe: The coding agent for chonky codebases**
-- 🔗 [Read on HackerNews](https://mistral.ai/products/vibe/)
-- 👤 By doener | 📈 75 points | 💬 26 comments
+**#2. Cracking the cryptogram in a Zürich law firm's window**
+- 🔗 [Read on HackerNews](https://www.dogatekin.com/blog/zurich-cryptogram/)
+- 👤 By thetrustworthy | 📈 94 points | 💬 3 comments
 
-**#3. Google Play Integrity locks out alternative operating systems**
-- 🔗 [Read on HackerNews](https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems)
-- 👤 By DeepLogin | 📈 606 points | 💬 270 comments
+**#3. Mt. Gox still hasn't finished paying creditors, 12 years on**
+- 🔗 [Read on HackerNews](https://blog.everstrike.io/mt-gox-repayment-timeline/)
+- 👤 By martin_hansen | 📈 75 points | 💬 38 comments
 
-**#4. Joint statement from OpenAI and Anthropic on recent advances in cryptography**
-- 🔗 [Read on HackerNews](https://openai.com/index/joint-statement-recent-advances-cryptography/)
-- 👤 By robbiet480 | 📈 64 points | 💬 34 comments
+**#4. LLM UI Smells and How to Avoid Them**
+- 🔗 [Read on HackerNews](https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb)
+- 👤 By supermatt | 📈 300 points | 💬 140 comments
 
-**#5. OpenEMR Electronic Health Record Platform Under Siege**
-- 🔗 [Read on HackerNews](https://www.vulncheck.com/blog/openemr-under-siege)
-- 👤 By ersinesen | 📈 78 points | 💬 17 comments
+**#5. How Hot Are Mitochondria?**
+- 🔗 [Read on HackerNews](https://matthewleighton.substack.com/p/how-hot-are-mitochondria)
+- 👤 By mleighton | 📈 197 points | 💬 56 comments
 
 
 
 > *This section is auto-updated daily with trending tech intelligence.*
+
 
 
 
