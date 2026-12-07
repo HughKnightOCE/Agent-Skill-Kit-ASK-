@@ -13,33 +13,30 @@
 
 ## 🚀 Today's Agent Intelligence
 
-> **Last Updated:** December 06, 2026
+> **Last Updated:** December 07, 2026
 
 ### 📊 Top 5 Trending Tech Stories
 
-**#1. Tencent solves 65 unsolved math problems with open-weight models and traces**
-- 🔗 [Read on HackerNews](https://hy.tencent.ai/research/hymath?langVersion=en)
-- 👤 By iamjs | 📈 332 points | 💬 81 comments
+**#1. Unprivileged users can hijack TCP ports on Linux kernels since 4.11**
+- 🔗 [Read on HackerNews](https://www.openwall.com/lists/oss-security/2026/12/07/3)
+- 👤 By acossta | 📈 204 points | 💬 34 comments
 
-**#2. Cracking the cryptogram in a Zürich law firm's window**
-- 🔗 [Read on HackerNews](https://www.dogatekin.com/blog/zurich-cryptogram/)
-- 👤 By thetrustworthy | 📈 94 points | 💬 3 comments
+**#3. 21-Year-Old Linux Kernel Flaw Enables Firewall Bypass via Crafted IPv6 Packets**
+- 🔗 [Read on HackerNews](https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/)
+- 👤 By talboren | 📈 51 points | 💬 13 comments
 
-**#3. Mt. Gox still hasn't finished paying creditors, 12 years on**
-- 🔗 [Read on HackerNews](https://blog.everstrike.io/mt-gox-repayment-timeline/)
-- 👤 By martin_hansen | 📈 75 points | 💬 38 comments
+**#4. Cohere Transcribe 2: Open-Weight Speech Recognition**
+- 🔗 [Read on HackerNews](https://cohere.com/blog/transcribe-2)
+- 👤 By handfuloflight | 📈 161 points | 💬 58 comments
 
-**#4. LLM UI Smells and How to Avoid Them**
-- 🔗 [Read on HackerNews](https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb)
-- 👤 By supermatt | 📈 300 points | 💬 140 comments
-
-**#5. How Hot Are Mitochondria?**
-- 🔗 [Read on HackerNews](https://matthewleighton.substack.com/p/how-hot-are-mitochondria)
-- 👤 By mleighton | 📈 197 points | 💬 56 comments
+**#5. They are vibecoding in the field**
+- 🔗 [Read on HackerNews](https://fig.blue/posts/they-are-vibecoding-in-the-field/)
+- 👤 By nathanfig | 📈 345 points | 💬 217 comments
 
 
 
 > *This section is auto-updated daily with trending tech intelligence.*
+
 
 
 
