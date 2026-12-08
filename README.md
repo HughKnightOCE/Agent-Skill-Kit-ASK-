@@ -13,29 +13,34 @@
 
 ## 🚀 Today's Agent Intelligence
 
-> **Last Updated:** December 07, 2026
+> **Last Updated:** December 08, 2026
 
 ### 📊 Top 5 Trending Tech Stories
 
-**#1. Unprivileged users can hijack TCP ports on Linux kernels since 4.11**
-- 🔗 [Read on HackerNews](https://www.openwall.com/lists/oss-security/2026/12/07/3)
-- 👤 By acossta | 📈 204 points | 💬 34 comments
+**#1. Nano Banana 3**
+- 🔗 [Read on HackerNews](https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/)
+- 👤 By ollin | 📈 625 points | 💬 318 comments
 
-**#3. 21-Year-Old Linux Kernel Flaw Enables Firewall Bypass via Crafted IPv6 Packets**
-- 🔗 [Read on HackerNews](https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/)
-- 👤 By talboren | 📈 51 points | 💬 13 comments
+**#2. Vega**
+- 🔗 [Read on HackerNews](https://www.nianticspatial.com/blog/vega)
+- 👤 By lnivlac | 📈 114 points | 💬 22 comments
 
-**#4. Cohere Transcribe 2: Open-Weight Speech Recognition**
-- 🔗 [Read on HackerNews](https://cohere.com/blog/transcribe-2)
-- 👤 By handfuloflight | 📈 161 points | 💬 58 comments
+**#3. After the Lead Detonation in Iowa**
+- 🔗 [Read on HackerNews](https://www.science.org/content/blog-post/after-lead-detonation-iowa)
+- 👤 By maxall4 | 📈 16 points | 💬 0 comments
 
-**#5. They are vibecoding in the field**
-- 🔗 [Read on HackerNews](https://fig.blue/posts/they-are-vibecoding-in-the-field/)
-- 👤 By nathanfig | 📈 345 points | 💬 217 comments
+**#4. On Donald Knuth’s lecture “Claude and The Art of Computer Programming”**
+- 🔗 [Read on HackerNews](https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end)
+- 👤 By encyclopedism | 📈 497 points | 💬 368 comments
+
+**#5. State of AI, 2026**
+- 🔗 [Read on HackerNews](https://openrouter.ai/state-of-ai/2026)
+- 👤 By vinhnx | 📈 187 points | 💬 69 comments
 
 
 
 > *This section is auto-updated daily with trending tech intelligence.*
+
 
 
 
