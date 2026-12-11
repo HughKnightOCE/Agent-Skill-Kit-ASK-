@@ -13,33 +13,34 @@
 
 ## 🚀 Today's Agent Intelligence
 
-> **Last Updated:** December 09, 2026
+> **Last Updated:** December 11, 2026
 
 ### 📊 Top 5 Trending Tech Stories
 
-**#1. After Oakland installed classroom air purifiers, kids missed less school**
-- 🔗 [Read on HackerNews](https://oaklandside.org/2026/12/04/after-oakland-installed-classroom-air-purifiers-kids-missed-less-school/)
-- 👤 By ceejayoz | 📈 217 points | 💬 107 comments
+**#1. GitLab pushes a prompt injection to every instance**
+- 🔗 [Read on HackerNews](https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/)
+- 👤 By gwehrli | 📈 417 points | 💬 249 comments
 
-**#2. The internet needs new locks. Don't let NSA pick them**
-- 🔗 [Read on HackerNews](https://soghoian.net/blog/internet-needs-new-locks/)
-- 👤 By charlieok | 📈 628 points | 💬 204 comments
+**#2. Romacs: Emacs in Rust, 180x Faster and Finally Multi-threaded**
+- 🔗 [Read on HackerNews](https://thanosapollo.org/posts/romacs-intro/)
+- 👤 By gjvc | 📈 130 points | 💬 66 comments
 
-**#3. Olo – A whole desktop for Linux, in the spirit of BeOS**
-- 🔗 [Read on HackerNews](https://olo-desktop.com/)
-- 👤 By akka47 | 📈 134 points | 💬 87 comments
+**#3. Bring back netbooks please**
+- 🔗 [Read on HackerNews](https://jetgirl.art/bring-back-netbooks-please/)
+- 👤 By speckx | 📈 196 points | 💬 231 comments
 
-**#4. How much water and electricity does AI use?**
-- 🔗 [Read on HackerNews](https://openai.com/index/how-much-water-and-electricity-does-ai-use/)
-- 👤 By tedsanders | 📈 118 points | 💬 149 comments
+**#4. Attention really is all you need**
+- 🔗 [Read on HackerNews](https://nickalexander.org/attention-really-is-all-you-need.html)
+- 👤 By nick007 | 📈 353 points | 💬 144 comments
 
-**#5. HashiCorp has identified unauthorized access to HCP Terraform**
-- 🔗 [Read on HackerNews](https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-9-2026/78844)
-- 👤 By jbrunclik | 📈 367 points | 💬 125 comments
+**#5. Artex: AI autonomous penetration testing system**
+- 🔗 [Read on HackerNews](https://github.com/BaaRai/ARTEX)
+- 👤 By lobo_tuerto | 📈 36 points | 💬 14 comments
 
 
 
 > *This section is auto-updated daily with trending tech intelligence.*
+
 
 
 
