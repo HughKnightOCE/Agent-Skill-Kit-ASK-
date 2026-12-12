@@ -13,33 +13,34 @@
 
 ## 🚀 Today's Agent Intelligence
 
-> **Last Updated:** December 11, 2026
+> **Last Updated:** December 12, 2026
 
 ### 📊 Top 5 Trending Tech Stories
 
-**#1. GitLab pushes a prompt injection to every instance**
-- 🔗 [Read on HackerNews](https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/)
-- 👤 By gwehrli | 📈 417 points | 💬 249 comments
+**#1. GPT-6.3 Astra**
+- 🔗 [Read on HackerNews](https://openai.com/index/introducing-gpt-6-3-astra/)
+- 👤 By sfkgtbor | 📈 1135 points | 💬 649 comments
 
-**#2. Romacs: Emacs in Rust, 180x Faster and Finally Multi-threaded**
-- 🔗 [Read on HackerNews](https://thanosapollo.org/posts/romacs-intro/)
-- 👤 By gjvc | 📈 130 points | 💬 66 comments
+**#2. Cosmopolitan v5.0**
+- 🔗 [Read on HackerNews](https://github.com/jart/cosmopolitan/releases/tag/5.0.0)
+- 👤 By rowbin | 📈 116 points | 💬 29 comments
 
-**#3. Bring back netbooks please**
-- 🔗 [Read on HackerNews](https://jetgirl.art/bring-back-netbooks-please/)
-- 👤 By speckx | 📈 196 points | 💬 231 comments
+**#3. Portable Markdown – A PDF Alternative**
+- 🔗 [Read on HackerNews](https://portablemarkdown.com)
+- 👤 By tilt | 📈 211 points | 💬 111 comments
 
-**#4. Attention really is all you need**
-- 🔗 [Read on HackerNews](https://nickalexander.org/attention-really-is-all-you-need.html)
-- 👤 By nick007 | 📈 353 points | 💬 144 comments
+**#4. Show HN: I built a retro game console for my kids**
+- 🔗 [Read on HackerNews](https://simedw.com/2026/12/10/skiva-retro-console/)
+- 👤 By simedw | 📈 95 points | 💬 23 comments
 
-**#5. Artex: AI autonomous penetration testing system**
-- 🔗 [Read on HackerNews](https://github.com/BaaRai/ARTEX)
-- 👤 By lobo_tuerto | 📈 36 points | 💬 14 comments
+**#5. Detecting unreported random number generation in scientific papers**
+- 🔗 [Read on HackerNews](https://moreisdifferent.blog/p/detecting-random-number-generator)
+- 👤 By RachelF | 📈 126 points | 💬 10 comments
 
 
 
 > *This section is auto-updated daily with trending tech intelligence.*
+
 
 
 
