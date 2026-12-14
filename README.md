@@ -13,33 +13,30 @@
 
 ## 🚀 Today's Agent Intelligence
 
-> **Last Updated:** December 13, 2026
+> **Last Updated:** December 14, 2026
 
 ### 📊 Top 5 Trending Tech Stories
 
-**#1. I found re-used images in Alzheimer's papers**
-- 🔗 [Read on HackerNews](https://science.caseyhandmer.com/alzheimers/)
-- 👤 By momentmaker | 📈 256 points | 💬 116 comments
+**#1. Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release**
+- 🔗 [Read on HackerNews](https://gravitylinux.org/blog/m4-release/)
+- 👤 By ADevWithAnIdea | 📈 312 points | 💬 144 comments
 
-**#2. OpenAI's proof of the Extended Riemann Hypothesis passes lean checks**
-- 🔗 [Read on HackerNews](https://math.mit.edu/~drew/erh/)
-- 👤 By pelican0 | 📈 103 points | 💬 63 comments
+**#2. Why I Am Leaving Canonical**
+- 🔗 [Read on HackerNews](https://vurt.org/articles/leaving-canonical/)
+- 👤 By lumpa | 📈 39 points | 💬 4 comments
 
-**#3. The abc conjecture [pdf]**
-- 🔗 [Read on HackerNews](https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf)
-- 👤 By asdfologist | 📈 470 points | 💬 458 comments
+**#4. Ancient DNA shows no sign of modern dog breeds until the Middle Ages**
+- 🔗 [Read on HackerNews](https://arstechnica.com/science/2026/12/europes-dog-breeds-can-be-traced-back-to-the-middle-ages/)
+- 👤 By vintagedave | 📈 64 points | 💬 17 comments
 
-**#4. Zinc: An OCaml Bytecode CPU on FPGA**
-- 🔗 [Read on HackerNews](https://www.tunbury.org/2026/12/02/zinc-fpga/)
-- 👤 By UncleOxidant | 📈 76 points | 💬 3 comments
-
-**#5. TableTop-Beamer: Atmospheric projection mapping for tabletop board games**
-- 🔗 [Read on HackerNews](https://github.com/McFredward/TableTop-Beamer)
-- 👤 By coconutrandom | 📈 263 points | 💬 57 comments
+**#5. Native macOS on OnePlus Pad 2 Pro**
+- 🔗 [Read on HackerNews](https://github.com/yzddmr6/onepluspad-2pro-macos/blob/main/README.en.md)
+- 👤 By subtlemuffins | 📈 84 points | 💬 38 comments
 
 
 
 > *This section is auto-updated daily with trending tech intelligence.*
+
 
 
 
