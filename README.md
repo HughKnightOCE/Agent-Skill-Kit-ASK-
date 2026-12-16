@@ -13,33 +13,34 @@
 
 ## 🚀 Today's Agent Intelligence
 
-> **Last Updated:** December 15, 2026
+> **Last Updated:** December 16, 2026
 
 ### 📊 Top 5 Trending Tech Stories
 
-**#1. GPT-6.3 Astra is a beast at video creation and 3D modeling**
-- 🔗 [Read on HackerNews](https://simonwillison.net/2026/Dec/13/astra-is-a-beast/)
-- 👤 By bigwheels | 📈 421 points | 💬 177 comments
+**#1. Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]**
+- 🔗 [Read on HackerNews](https://www.youtube.com/watch?v=1Lka-hNXP74)
+- 👤 By zdw | 📈 319 points | 💬 57 comments
 
-**#2. Skydive**
-- 🔗 [Read on HackerNews](https://openai.com/index/meet-skydive/)
-- 👤 By amima | 📈 1285 points | 💬 1120 comments
+**#2. Researcher releases iOS zero-day after no response from Apple**
+- 🔗 [Read on HackerNews](https://github.com/lostfnm/hotd0g)
+- 👤 By edent | 📈 1902 points | 💬 981 comments
 
-**#3. DeepSeek-v4.1-Flash-1214**
-- 🔗 [Read on HackerNews](https://api-docs.deepseek.com/zh-cn/updates/)
-- 👤 By dares2573 | 📈 2037 points | 💬 875 comments
+**#3. AI attack tools are making margin calls on tech debt**
+- 🔗 [Read on HackerNews](https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/)
+- 👤 By notfried | 📈 35 points | 💬 9 comments
 
-**#4. How to get P-384 certificates from Let's Encrypt**
-- 🔗 [Read on HackerNews](https://sslboard.com/blog/p384-certificates-lets-encrypt.md/)
-- 👤 By weddpros | 📈 77 points | 💬 31 comments
+**#4. OpenPilot 1.0**
+- 🔗 [Read on HackerNews](https://blog.comma.ai/openpilot1.0/)
+- 👤 By aghuang | 📈 669 points | 💬 254 comments
 
-**#5. Qualcomm builds its next flagship phone chip like a laptop processor**
-- 🔗 [Read on HackerNews](https://www.notebookcheck.net/Exclusive-Qualcomm-builds-its-next-flagship-phone-chip-like-a-laptop-processor-and-that-is-concerning.1475714.0.html)
-- 👤 By thunderbong | 📈 16 points | 💬 1 comments
+**#5. Privacy and Security Notice: Health100 Personal Health Records Privacy Policy**
+- 🔗 [Read on HackerNews](https://www.health100.com/phr_privacy_policy)
+- 👤 By sklargh | 📈 347 points | 💬 100 comments
 
 
 
 > *This section is auto-updated daily with trending tech intelligence.*
+
 
 
 
