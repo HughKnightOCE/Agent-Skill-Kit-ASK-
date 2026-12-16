@@ -17,29 +17,30 @@
 
 ### 📊 Top 5 Trending Tech Stories
 
-**#1. Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]**
-- 🔗 [Read on HackerNews](https://www.youtube.com/watch?v=1Lka-hNXP74)
-- 👤 By zdw | 📈 319 points | 💬 57 comments
+**#1. Gemini Titanium**
+- 🔗 [Read on HackerNews](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/)
+- 👤 By acossta | 📈 466 points | 💬 214 comments
 
-**#2. Researcher releases iOS zero-day after no response from Apple**
-- 🔗 [Read on HackerNews](https://github.com/lostfnm/hotd0g)
-- 👤 By edent | 📈 1902 points | 💬 981 comments
+**#2. Allstate has been attacked almost continuously by AI tools**
+- 🔗 [Read on HackerNews](https://www.allstate.com/serviceupdate)
+- 👤 By deroe | 📈 277 points | 💬 190 comments
 
-**#3. AI attack tools are making margin calls on tech debt**
-- 🔗 [Read on HackerNews](https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/)
-- 👤 By notfried | 📈 35 points | 💬 9 comments
+**#3. Micron and Apple expand partnership with American-made memory**
+- 🔗 [Read on HackerNews](https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/)
+- 👤 By frizlab | 📈 294 points | 💬 116 comments
 
-**#4. OpenPilot 1.0**
-- 🔗 [Read on HackerNews](https://blog.comma.ai/openpilot1.0/)
-- 👤 By aghuang | 📈 669 points | 💬 254 comments
+**#4. AI undermines decades of research on effective problem solving**
+- 🔗 [Read on HackerNews](https://www.fast.ai/posts/2026-12-09-problem-finding/)
+- 👤 By eigenBasis | 📈 144 points | 💬 61 comments
 
-**#5. Privacy and Security Notice: Health100 Personal Health Records Privacy Policy**
-- 🔗 [Read on HackerNews](https://www.health100.com/phr_privacy_policy)
-- 👤 By sklargh | 📈 347 points | 💬 100 comments
+**#5. Opensky – Open-source alternative to OpenAI Skydive**
+- 🔗 [Read on HackerNews](https://github.com/saadkamal/opensky)
+- 👤 By alfanick | 📈 260 points | 💬 76 comments
 
 
 
 > *This section is auto-updated daily with trending tech intelligence.*
+
 
 
 
