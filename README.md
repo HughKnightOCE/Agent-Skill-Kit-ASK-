@@ -13,33 +13,26 @@
 
 ## 🚀 Today's Agent Intelligence
 
-> **Last Updated:** December 16, 2026
+> **Last Updated:** December 17, 2026
 
 ### 📊 Top 5 Trending Tech Stories
 
-**#1. Gemini Titanium**
-- 🔗 [Read on HackerNews](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/)
-- 👤 By acossta | 📈 466 points | 💬 214 comments
+**#1. Bill C-22's passage is a generational mistake**
+- 🔗 [Read on HackerNews](https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake)
+- 👤 By laurex | 📈 309 points | 💬 52 comments
 
-**#2. Allstate has been attacked almost continuously by AI tools**
-- 🔗 [Read on HackerNews](https://www.allstate.com/serviceupdate)
-- 👤 By deroe | 📈 277 points | 💬 190 comments
+**#2. OpenCode ditches Electron for native Rust: up to 100x faster, 40 MB RAM**
+- 🔗 [Read on HackerNews](https://opencode.ai/changelog/v2.6.0)
+- 👤 By wondersky | 📈 77 points | 💬 39 comments
 
-**#3. Micron and Apple expand partnership with American-made memory**
-- 🔗 [Read on HackerNews](https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/)
-- 👤 By frizlab | 📈 294 points | 💬 116 comments
-
-**#4. AI undermines decades of research on effective problem solving**
-- 🔗 [Read on HackerNews](https://www.fast.ai/posts/2026-12-09-problem-finding/)
-- 👤 By eigenBasis | 📈 144 points | 💬 61 comments
-
-**#5. Opensky – Open-source alternative to OpenAI Skydive**
-- 🔗 [Read on HackerNews](https://github.com/saadkamal/opensky)
-- 👤 By alfanick | 📈 260 points | 💬 76 comments
+**#3. CVE-2026-128988: PHP shell escaping bypass legacy charsets – command injection**
+- 🔗 [Read on HackerNews](https://github.com/php/php-src/security/advisories/GHSA-8w5p-3fr7-83xp)
+- 👤 By petecooper | 📈 87 points | 💬 20 comments
 
 
 
 > *This section is auto-updated daily with trending tech intelligence.*
+
 
 
 
