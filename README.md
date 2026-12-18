@@ -13,25 +13,34 @@
 
 ## 🚀 Today's Agent Intelligence
 
-> **Last Updated:** December 17, 2026
+> **Last Updated:** December 18, 2026
 
 ### 📊 Top 5 Trending Tech Stories
 
-**#1. Bill C-22's passage is a generational mistake**
-- 🔗 [Read on HackerNews](https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake)
-- 👤 By laurex | 📈 309 points | 💬 52 comments
+**#1. Long Live Anna's Archive**
+- 🔗 [Read on HackerNews](https://murugappan.com/long-live-annas-archive/)
+- 👤 By illo | 📈 314 points | 💬 91 comments
 
-**#2. OpenCode ditches Electron for native Rust: up to 100x faster, 40 MB RAM**
-- 🔗 [Read on HackerNews](https://opencode.ai/changelog/v2.6.0)
-- 👤 By wondersky | 📈 77 points | 💬 39 comments
+**#2. Contabo got pwned. How bad is it? They'd like to know too**
+- 🔗 [Read on HackerNews](https://chalmovsky.com/posts/contabo)
+- 👤 By chalmovsky | 📈 72 points | 💬 14 comments
 
-**#3. CVE-2026-128988: PHP shell escaping bypass legacy charsets – command injection**
-- 🔗 [Read on HackerNews](https://github.com/php/php-src/security/advisories/GHSA-8w5p-3fr7-83xp)
-- 👤 By petecooper | 📈 87 points | 💬 20 comments
+**#3. Using Apple's foundation models in Wolfram Language sessions**
+- 🔗 [Read on HackerNews](https://community.wolfram.com/t/using-apples-foundation-models-in-wolfram-language-sessions/28659)
+- 👤 By antononcube | 📈 31 points | 💬 4 comments
+
+**#4. IP address retention by ISPs approved in Germany**
+- 🔗 [Read on HackerNews](https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-ip-adressspeicherung-1245328)
+- 👤 By ratio53 | 📈 316 points | 💬 230 comments
+
+**#5. Lies, Damned Lies, and AI Benchmarks**
+- 🔗 [Read on HackerNews](https://hamel.dev/blog/posts/benchmarks/)
+- 👤 By matt_d | 📈 270 points | 💬 111 comments
 
 
 
 > *This section is auto-updated daily with trending tech intelligence.*
+
 
 
 
