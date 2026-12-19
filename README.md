@@ -13,33 +13,30 @@
 
 ## 🚀 Today's Agent Intelligence
 
-> **Last Updated:** December 18, 2026
+> **Last Updated:** December 19, 2026
 
 ### 📊 Top 5 Trending Tech Stories
 
-**#1. Long Live Anna's Archive**
-- 🔗 [Read on HackerNews](https://murugappan.com/long-live-annas-archive/)
-- 👤 By illo | 📈 314 points | 💬 91 comments
+**#1. The Wastefulness of Tech**
+- 🔗 [Read on HackerNews](https://tadaima.bearblog.dev/buy-buy-buy-consume-consume-consume/)
+- 👤 By ExMachina73 | 📈 119 points | 💬 57 comments
 
-**#2. Contabo got pwned. How bad is it? They'd like to know too**
-- 🔗 [Read on HackerNews](https://chalmovsky.com/posts/contabo)
-- 👤 By chalmovsky | 📈 72 points | 💬 14 comments
+**#3. What Happened to 3dfx**
+- 🔗 [Read on HackerNews](https://dfarq.homeip.net/why-3dfx-failed-in-the-year-2000/)
+- 👤 By ibobev | 📈 103 points | 💬 53 comments
 
-**#3. Using Apple's foundation models in Wolfram Language sessions**
-- 🔗 [Read on HackerNews](https://community.wolfram.com/t/using-apples-foundation-models-in-wolfram-language-sessions/28659)
-- 👤 By antononcube | 📈 31 points | 💬 4 comments
+**#4. Anna's Archive Torrent Swarm Triage**
+- 🔗 [Read on HackerNews](https://project-elyx.github.io/ATor/)
+- 👤 By rendx | 📈 1310 points | 💬 350 comments
 
-**#4. IP address retention by ISPs approved in Germany**
-- 🔗 [Read on HackerNews](https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-ip-adressspeicherung-1245328)
-- 👤 By ratio53 | 📈 316 points | 💬 230 comments
-
-**#5. Lies, Damned Lies, and AI Benchmarks**
-- 🔗 [Read on HackerNews](https://hamel.dev/blog/posts/benchmarks/)
-- 👤 By matt_d | 📈 270 points | 💬 111 comments
+**#5. Muse Glimmer 1.5**
+- 🔗 [Read on HackerNews](https://dev.meta.ai/models/muse-glimmer)
+- 👤 By giancarlostoro | 📈 639 points | 💬 186 comments
 
 
 
 > *This section is auto-updated daily with trending tech intelligence.*
+
 
 
 
