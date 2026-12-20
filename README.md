@@ -13,29 +13,30 @@
 
 ## 🚀 Today's Agent Intelligence
 
-> **Last Updated:** December 19, 2026
+> **Last Updated:** December 20, 2026
 
 ### 📊 Top 5 Trending Tech Stories
 
-**#1. The Wastefulness of Tech**
-- 🔗 [Read on HackerNews](https://tadaima.bearblog.dev/buy-buy-buy-consume-consume-consume/)
-- 👤 By ExMachina73 | 📈 119 points | 💬 57 comments
+**#1. Block Anthropic traffic from your websites**
+- 🔗 [Read on HackerNews](https://github.com/LEXUGE/robotic)
+- 👤 By ashbreaker | 📈 530 points | 💬 255 comments
 
-**#3. What Happened to 3dfx**
-- 🔗 [Read on HackerNews](https://dfarq.homeip.net/why-3dfx-failed-in-the-year-2000/)
-- 👤 By ibobev | 📈 103 points | 💬 53 comments
+**#3. TypeScript's new Content Mapper API is a big deal**
+- 🔗 [Read on HackerNews](https://colinhacks.com/essays/typescript-content-mappers)
+- 👤 By colinmcd | 📈 314 points | 💬 83 comments
 
-**#4. Anna's Archive Torrent Swarm Triage**
-- 🔗 [Read on HackerNews](https://project-elyx.github.io/ATor/)
-- 👤 By rendx | 📈 1310 points | 💬 350 comments
+**#4. Rome: Rise and Fall – A new C64 strategy game**
+- 🔗 [Read on HackerNews](https://windigoproductions.itch.io/rome-rise-and-fall)
+- 👤 By ibobev | 📈 48 points | 💬 7 comments
 
-**#5. Muse Glimmer 1.5**
-- 🔗 [Read on HackerNews](https://dev.meta.ai/models/muse-glimmer)
-- 👤 By giancarlostoro | 📈 639 points | 💬 186 comments
+**#5. We Still Need to Memorise**
+- 🔗 [Read on HackerNews](https://www.dcaulfield.com/memorisation-chatgpt)
+- 👤 By cauliflower99 | 📈 135 points | 💬 56 comments
 
 
 
 > *This section is auto-updated daily with trending tech intelligence.*
+
 
 
 
