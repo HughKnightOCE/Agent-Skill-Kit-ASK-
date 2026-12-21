@@ -13,29 +13,34 @@
 
 ## 🚀 Today's Agent Intelligence
 
-> **Last Updated:** December 20, 2026
+> **Last Updated:** December 21, 2026
 
 ### 📊 Top 5 Trending Tech Stories
 
-**#1. Block Anthropic traffic from your websites**
-- 🔗 [Read on HackerNews](https://github.com/LEXUGE/robotic)
-- 👤 By ashbreaker | 📈 530 points | 💬 255 comments
+**#1. Pi Roam**
+- 🔗 [Read on HackerNews](https://pi.dev/roam)
+- 👤 By warthog | 📈 263 points | 💬 90 comments
 
-**#3. TypeScript's new Content Mapper API is a big deal**
-- 🔗 [Read on HackerNews](https://colinhacks.com/essays/typescript-content-mappers)
-- 👤 By colinmcd | 📈 314 points | 💬 83 comments
+**#2. 4k malicious agent skills on skills.sh deliver a Windows infostealer**
+- 🔗 [Read on HackerNews](https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/)
+- 👤 By acossta | 📈 161 points | 💬 54 comments
 
-**#4. Rome: Rise and Fall – A new C64 strategy game**
-- 🔗 [Read on HackerNews](https://windigoproductions.itch.io/rome-rise-and-fall)
-- 👤 By ibobev | 📈 48 points | 💬 7 comments
+**#3. GPT‑Ada helps physicists make progress on decades-old problems**
+- 🔗 [Read on HackerNews](https://openai.com/index/gpt-ada-physics/)
+- 👤 By chaos_emergent | 📈 250 points | 💬 73 comments
 
-**#5. We Still Need to Memorise**
-- 🔗 [Read on HackerNews](https://www.dcaulfield.com/memorisation-chatgpt)
-- 👤 By cauliflower99 | 📈 135 points | 💬 56 comments
+**#4. The Anti-Singularity**
+- 🔗 [Read on HackerNews](https://www.math.columbia.edu/~woit/wordpress/?p=16057)
+- 👤 By jjgreen | 📈 157 points | 💬 72 comments
+
+**#5. Darktable 5.8.0**
+- 🔗 [Read on HackerNews](https://www.darktable.org/2026/12/darktable-5.8.0-released/)
+- 👤 By xiaoyu2006 | 📈 169 points | 💬 47 comments
 
 
 
 > *This section is auto-updated daily with trending tech intelligence.*
+
 
 
 
