@@ -13,33 +13,34 @@
 
 ## 🚀 Today's Agent Intelligence
 
-> **Last Updated:** December 21, 2026
+> **Last Updated:** December 22, 2026
 
 ### 📊 Top 5 Trending Tech Stories
 
-**#1. Pi Roam**
-- 🔗 [Read on HackerNews](https://pi.dev/roam)
-- 👤 By warthog | 📈 263 points | 💬 90 comments
+**#1. Linux on Apple Silicon M1-M6**
+- 🔗 [Read on HackerNews](https://aurorasilicon.org/)
+- 👤 By jgoyvaerts | 📈 381 points | 💬 251 comments
 
-**#2. 4k malicious agent skills on skills.sh deliver a Windows infostealer**
-- 🔗 [Read on HackerNews](https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/)
-- 👤 By acossta | 📈 161 points | 💬 54 comments
+**#2. Endometriosis: A Cancer-Like Phenomenon**
+- 🔗 [Read on HackerNews](https://www.intechopen.com/chapters/1241764)
+- 👤 By Topfi | 📈 235 points | 💬 58 comments
 
-**#3. GPT‑Ada helps physicists make progress on decades-old problems**
-- 🔗 [Read on HackerNews](https://openai.com/index/gpt-ada-physics/)
-- 👤 By chaos_emergent | 📈 250 points | 💬 73 comments
+**#3. Claude won't finish an XSS audit on my own website without “Defense Access”**
+- 🔗 [Read on HackerNews](https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27)
+- 👤 By hoodied | 📈 1351 points | 💬 400 comments
 
-**#4. The Anti-Singularity**
-- 🔗 [Read on HackerNews](https://www.math.columbia.edu/~woit/wordpress/?p=16057)
-- 👤 By jjgreen | 📈 157 points | 💬 72 comments
+**#4. Bosch launches official heat pump APIs for local and remote access**
+- 🔗 [Read on HackerNews](https://developer.bosch-homecomfortgroup.com/)
+- 👤 By n03dic0de3 | 📈 260 points | 💬 133 comments
 
-**#5. Darktable 5.8.0**
-- 🔗 [Read on HackerNews](https://www.darktable.org/2026/12/darktable-5.8.0-released/)
-- 👤 By xiaoyu2006 | 📈 169 points | 💬 47 comments
+**#5. Mistral Discovery: Frontier AI in the hands of scientists**
+- 🔗 [Read on HackerNews](https://mistral.ai/news/mistral-discovery/)
+- 👤 By notfried | 📈 25 points | 💬 2 comments
 
 
 
 > *This section is auto-updated daily with trending tech intelligence.*
+
 
 
 
