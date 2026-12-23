@@ -13,33 +13,30 @@
 
 ## 🚀 Today's Agent Intelligence
 
-> **Last Updated:** December 22, 2026
+> **Last Updated:** December 23, 2026
 
 ### 📊 Top 5 Trending Tech Stories
 
-**#1. Linux on Apple Silicon M1-M6**
-- 🔗 [Read on HackerNews](https://aurorasilicon.org/)
-- 👤 By jgoyvaerts | 📈 381 points | 💬 251 comments
+**#1. Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB**
+- 🔗 [Read on HackerNews](https://github.com/erfanzar/inferrex)
+- 👤 By erfanzar | 📈 136 points | 💬 22 comments
 
-**#2. Endometriosis: A Cancer-Like Phenomenon**
-- 🔗 [Read on HackerNews](https://www.intechopen.com/chapters/1241764)
-- 👤 By Topfi | 📈 235 points | 💬 58 comments
+**#3. Undocumented Hacker News Features**
+- 🔗 [Read on HackerNews](https://github.com/minimaxir/hacker-news-undocumented)
+- 👤 By matheusmoreira | 📈 319 points | 💬 99 comments
 
-**#3. Claude won't finish an XSS audit on my own website without “Defense Access”**
-- 🔗 [Read on HackerNews](https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27)
-- 👤 By hoodied | 📈 1351 points | 💬 400 comments
+**#4. The UK Web Archive: continuing our work behind the scenes**
+- 🔗 [Read on HackerNews](https://www.bl.uk/stories/blogs/posts/the-uk-web-archive-continuing-our-work-behind-the-scenes)
+- 👤 By latein | 📈 59 points | 💬 4 comments
 
-**#4. Bosch launches official heat pump APIs for local and remote access**
-- 🔗 [Read on HackerNews](https://developer.bosch-homecomfortgroup.com/)
-- 👤 By n03dic0de3 | 📈 260 points | 💬 133 comments
-
-**#5. Mistral Discovery: Frontier AI in the hands of scientists**
-- 🔗 [Read on HackerNews](https://mistral.ai/news/mistral-discovery/)
-- 👤 By notfried | 📈 25 points | 💬 2 comments
+**#5. Claude 5.6 kills guaranteed JSON outputs and bills you when it fails**
+- 🔗 [Read on HackerNews](https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html)
+- 👤 By cromka | 📈 233 points | 💬 77 comments
 
 
 
 > *This section is auto-updated daily with trending tech intelligence.*
+
 
 
 
