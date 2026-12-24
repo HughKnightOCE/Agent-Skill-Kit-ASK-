@@ -13,29 +13,34 @@
 
 ## 🚀 Today's Agent Intelligence
 
-> **Last Updated:** December 23, 2026
+> **Last Updated:** December 24, 2026
 
 ### 📊 Top 5 Trending Tech Stories
 
-**#1. Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB**
-- 🔗 [Read on HackerNews](https://github.com/erfanzar/inferrex)
-- 👤 By erfanzar | 📈 136 points | 💬 22 comments
+**#1. Judge Bans Meta Glasses Effective Immediately in the Netherlands**
+- 🔗 [Read on HackerNews](https://www.thefirewall.eu/en/articles/offlimits-en-the-firewall-winnen-kort-geding-rechter-verbiedt-meta-bril-per-direct)
+- 👤 By Vinnl | 📈 982 points | 💬 506 comments
 
-**#3. Undocumented Hacker News Features**
-- 🔗 [Read on HackerNews](https://github.com/minimaxir/hacker-news-undocumented)
-- 👤 By matheusmoreira | 📈 319 points | 💬 99 comments
+**#2. Jensen Huang says Nvidia will now be a frontier AI model company**
+- 🔗 [Read on HackerNews](https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda)
+- 👤 By theanonymousone | 📈 601 points | 💬 375 comments
 
-**#4. The UK Web Archive: continuing our work behind the scenes**
-- 🔗 [Read on HackerNews](https://www.bl.uk/stories/blogs/posts/the-uk-web-archive-continuing-our-work-behind-the-scenes)
-- 👤 By latein | 📈 59 points | 💬 4 comments
+**#3. The Hackintosh Is Back**
+- 🔗 [Read on HackerNews](https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/)
+- 👤 By trollied | 📈 54 points | 💬 7 comments
 
-**#5. Claude 5.6 kills guaranteed JSON outputs and bills you when it fails**
-- 🔗 [Read on HackerNews](https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html)
-- 👤 By cromka | 📈 233 points | 💬 77 comments
+**#4. Meta Glasses Banned in the Netherlands**
+- 🔗 [Read on HackerNews](https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBAMS:2026:12602)
+- 👤 By dkams | 📈 496 points | 💬 85 comments
+
+**#5. Loyal Puli 1.5**
+- 🔗 [Read on HackerNews](https://loyal.ai/puli1.5)
+- 👤 By tosh | 📈 91 points | 💬 29 comments
 
 
 
 > *This section is auto-updated daily with trending tech intelligence.*
+
 
 
 
