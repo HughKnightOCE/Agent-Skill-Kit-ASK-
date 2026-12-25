@@ -13,33 +13,30 @@
 
 ## 🚀 Today's Agent Intelligence
 
-> **Last Updated:** December 24, 2026
+> **Last Updated:** December 25, 2026
 
 ### 📊 Top 5 Trending Tech Stories
 
-**#1. Judge Bans Meta Glasses Effective Immediately in the Netherlands**
-- 🔗 [Read on HackerNews](https://www.thefirewall.eu/en/articles/offlimits-en-the-firewall-winnen-kort-geding-rechter-verbiedt-meta-bril-per-direct)
-- 👤 By Vinnl | 📈 982 points | 💬 506 comments
+**#1. Found a backdoor on my NixOS laptop**
+- 🔗 [Read on HackerNews](https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793)
+- 👤 By aendruk | 📈 158 points | 💬 51 comments
 
-**#2. Jensen Huang says Nvidia will now be a frontier AI model company**
-- 🔗 [Read on HackerNews](https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda)
-- 👤 By theanonymousone | 📈 601 points | 💬 375 comments
+**#2. The Grug Brained Developer (2022)**
+- 🔗 [Read on HackerNews](https://grugbrain.dev/)
+- 👤 By tosh | 📈 307 points | 💬 95 comments
 
-**#3. The Hackintosh Is Back**
-- 🔗 [Read on HackerNews](https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/)
-- 👤 By trollied | 📈 54 points | 💬 7 comments
+**#3. KFC Japan breach exposes up to 17.45M app accounts**
+- 🔗 [Read on HackerNews](https://japan.kfc.co.jp/news_release/8208)
+- 👤 By frostbyte64 | 📈 134 points | 💬 64 comments
 
-**#4. Meta Glasses Banned in the Netherlands**
-- 🔗 [Read on HackerNews](https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBAMS:2026:12602)
-- 👤 By dkams | 📈 496 points | 💬 85 comments
-
-**#5. Loyal Puli 1.5**
-- 🔗 [Read on HackerNews](https://loyal.ai/puli1.5)
-- 👤 By tosh | 📈 91 points | 💬 29 comments
+**#5. Opus disagreed with my decisions changed my project and lied about it**
+- 🔗 [Read on HackerNews](https://twitter.com/ky__zo/status/2136193907243286847)
+- 👤 By kyzo | 📈 464 points | 💬 162 comments
 
 
 
 > *This section is auto-updated daily with trending tech intelligence.*
+
 
 
 
