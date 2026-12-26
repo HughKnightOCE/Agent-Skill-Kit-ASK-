@@ -13,29 +13,34 @@
 
 ## 🚀 Today's Agent Intelligence
 
-> **Last Updated:** December 25, 2026
+> **Last Updated:** December 26, 2026
 
 ### 📊 Top 5 Trending Tech Stories
 
-**#1. Found a backdoor on my NixOS laptop**
-- 🔗 [Read on HackerNews](https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793)
-- 👤 By aendruk | 📈 158 points | 💬 51 comments
+**#1. Simpler, Faster, Alternative to Nix**
+- 🔗 [Read on HackerNews](https://namios.dev/#)
+- 👤 By kunnbb | 📈 139 points | 💬 66 comments
 
-**#2. The Grug Brained Developer (2022)**
-- 🔗 [Read on HackerNews](https://grugbrain.dev/)
-- 👤 By tosh | 📈 307 points | 💬 95 comments
+**#2. We are investigating a security incident affecting the Gem platform**
+- 🔗 [Read on HackerNews](https://status.gem.com)
+- 👤 By jequals5 | 📈 22 points | 💬 14 comments
 
-**#3. KFC Japan breach exposes up to 17.45M app accounts**
-- 🔗 [Read on HackerNews](https://japan.kfc.co.jp/news_release/8208)
-- 👤 By frostbyte64 | 📈 134 points | 💬 64 comments
+**#3. Show HN: Touch screens for Home Assistant – esphome / lvgl**
+- 🔗 [Read on HackerNews](https://github.com/MaxGramser/homeassistant_espscreen)
+- 👤 By tuct | 📈 151 points | 💬 38 comments
 
-**#5. Opus disagreed with my decisions changed my project and lied about it**
-- 🔗 [Read on HackerNews](https://twitter.com/ky__zo/status/2136193907243286847)
-- 👤 By kyzo | 📈 464 points | 💬 162 comments
+**#4. Superintelligence 1: 72.9M SOTA frontier reasoning language model**
+- 🔗 [Read on HackerNews](https://github.com/CyberTofue/Superintelligence-1)
+- 👤 By Bluestein | 📈 4 points | 💬 0 comments
+
+**#5. Lost our home in Georgia to eminent domain for a data center**
+- 🔗 [Read on HackerNews](https://twitter.com/Ansleysgarden/status/2135831753877016946)
+- 👤 By paulnpace | 📈 171 points | 💬 135 comments
 
 
 
 > *This section is auto-updated daily with trending tech intelligence.*
+
 
 
 
