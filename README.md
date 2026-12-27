@@ -13,33 +13,34 @@
 
 ## 🚀 Today's Agent Intelligence
 
-> **Last Updated:** December 26, 2026
+> **Last Updated:** December 27, 2026
 
 ### 📊 Top 5 Trending Tech Stories
 
-**#1. Simpler, Faster, Alternative to Nix**
-- 🔗 [Read on HackerNews](https://namios.dev/#)
-- 👤 By kunnbb | 📈 139 points | 💬 66 comments
+**#1. New Collision Attacks on SHA-512 (37- and 38-step practical collisions)**
+- 🔗 [Read on HackerNews](https://eprint.iacr.org/2026/3595)
+- 👤 By quantumauditlab | 📈 285 points | 💬 87 comments
 
-**#2. We are investigating a security incident affecting the Gem platform**
-- 🔗 [Read on HackerNews](https://status.gem.com)
-- 👤 By jequals5 | 📈 22 points | 💬 14 comments
+**#2. Tinyapps.org: catalog of <1.44MB software for Windows and Mac**
+- 🔗 [Read on HackerNews](https://tinyapps.org/)
+- 👤 By _mpn_ | 📈 68 points | 💬 13 comments
 
-**#3. Show HN: Touch screens for Home Assistant – esphome / lvgl**
-- 🔗 [Read on HackerNews](https://github.com/MaxGramser/homeassistant_espscreen)
-- 👤 By tuct | 📈 151 points | 💬 38 comments
+**#3. Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023**
+- 🔗 [Read on HackerNews](https://epoch.ai/data-insights/nvidia-euv-capacity-share)
+- 👤 By acossta | 📈 56 points | 💬 25 comments
 
-**#4. Superintelligence 1: 72.9M SOTA frontier reasoning language model**
-- 🔗 [Read on HackerNews](https://github.com/CyberTofue/Superintelligence-1)
-- 👤 By Bluestein | 📈 4 points | 💬 0 comments
+**#4. Asahi Linux Progress Linux 7.4**
+- 🔗 [Read on HackerNews](https://asahilinux.org/2026/12/progress-report-7-4/)
+- 👤 By hjun1052 | 📈 237 points | 💬 106 comments
 
-**#5. Lost our home in Georgia to eminent domain for a data center**
-- 🔗 [Read on HackerNews](https://twitter.com/Ansleysgarden/status/2135831753877016946)
-- 👤 By paulnpace | 📈 171 points | 💬 135 comments
+**#5. Dedicated Cryptanalysis Safeguards for Gemini**
+- 🔗 [Read on HackerNews](https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/)
+- 👤 By rbinv | 📈 60 points | 💬 48 comments
 
 
 
 > *This section is auto-updated daily with trending tech intelligence.*
+
 
 
 
