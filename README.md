@@ -13,33 +13,30 @@
 
 ## 🚀 Today's Agent Intelligence
 
-> **Last Updated:** December 27, 2026
+> **Last Updated:** December 28, 2026
 
 ### 📊 Top 5 Trending Tech Stories
 
-**#1. New Collision Attacks on SHA-512 (37- and 38-step practical collisions)**
-- 🔗 [Read on HackerNews](https://eprint.iacr.org/2026/3595)
-- 👤 By quantumauditlab | 📈 285 points | 💬 87 comments
+**#1. Claymation with Three.js**
+- 🔗 [Read on HackerNews](https://github.com/fournarin/claymation)
+- 👤 By _doctor_love | 📈 336 points | 💬 73 comments
 
-**#2. Tinyapps.org: catalog of <1.44MB software for Windows and Mac**
-- 🔗 [Read on HackerNews](https://tinyapps.org/)
-- 👤 By _mpn_ | 📈 68 points | 💬 13 comments
+**#2. Major breach of Ansible's official registry**
+- 🔗 [Read on HackerNews](https://lava.security/blog/ansible-galaxy-compromise)
+- 👤 By geerlingguy | 📈 220 points | 💬 55 comments
 
-**#3. Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023**
-- 🔗 [Read on HackerNews](https://epoch.ai/data-insights/nvidia-euv-capacity-share)
-- 👤 By acossta | 📈 56 points | 💬 25 comments
+**#3. What Will Enter the Public Domain in 2027?**
+- 🔗 [Read on HackerNews](https://publicdomainreview.org/features/entering-the-public-domain/2027/)
+- 👤 By ChrisArchitect | 📈 19 points | 💬 1 comments
 
-**#4. Asahi Linux Progress Linux 7.4**
-- 🔗 [Read on HackerNews](https://asahilinux.org/2026/12/progress-report-7-4/)
-- 👤 By hjun1052 | 📈 237 points | 💬 106 comments
-
-**#5. Dedicated Cryptanalysis Safeguards for Gemini**
-- 🔗 [Read on HackerNews](https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/)
-- 👤 By rbinv | 📈 60 points | 💬 48 comments
+**#4. OpenSSH 10.7**
+- 🔗 [Read on HackerNews](https://www.openssh.org/releasenotes.html)
+- 👤 By hellcow | 📈 421 points | 💬 101 comments
 
 
 
 > *This section is auto-updated daily with trending tech intelligence.*
+
 
 
 
