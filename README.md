@@ -13,29 +13,34 @@
 
 ## 🚀 Today's Agent Intelligence
 
-> **Last Updated:** December 28, 2026
+> **Last Updated:** December 29, 2026
 
 ### 📊 Top 5 Trending Tech Stories
 
-**#1. Claymation with Three.js**
-- 🔗 [Read on HackerNews](https://github.com/fournarin/claymation)
-- 👤 By _doctor_love | 📈 336 points | 💬 73 comments
+**#1. Google says attacker copied Gemini 4 Hydrogen and Carbon code**
+- 🔗 [Read on HackerNews](https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/)
+- 👤 By acossta | 📈 685 points | 💬 389 comments
 
-**#2. Major breach of Ansible's official registry**
-- 🔗 [Read on HackerNews](https://lava.security/blog/ansible-galaxy-compromise)
-- 👤 By geerlingguy | 📈 220 points | 💬 55 comments
+**#2. Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s**
+- 🔗 [Read on HackerNews](https://github.com/simeronAI/marlin)
+- 👤 By CostasSarantino | 📈 105 points | 💬 27 comments
 
-**#3. What Will Enter the Public Domain in 2027?**
-- 🔗 [Read on HackerNews](https://publicdomainreview.org/features/entering-the-public-domain/2027/)
-- 👤 By ChrisArchitect | 📈 19 points | 💬 1 comments
+**#3. Sony updates PlayStation privacy policy with AI rules users can't opt out of**
+- 🔗 [Read on HackerNews](https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html)
+- 👤 By g0xA52A2A | 📈 479 points | 💬 256 comments
 
-**#4. OpenSSH 10.7**
-- 🔗 [Read on HackerNews](https://www.openssh.org/releasenotes.html)
-- 👤 By hellcow | 📈 421 points | 💬 101 comments
+**#4. Show HN: Kanti TTS – 254KB CPU-Only, Open-Source Neural TTS Model**
+- 🔗 [Read on HackerNews](https://kantiai.com/)
+- 👤 By saretup | 📈 97 points | 💬 46 comments
+
+**#5. Langlands reciprocity for GL_n over number fields and Grand Riemann Hypothesis**
+- 🔗 [Read on HackerNews](https://github.com/constantterm/gln)
+- 👤 By eab- | 📈 150 points | 💬 101 comments
 
 
 
 > *This section is auto-updated daily with trending tech intelligence.*
+
 
 
 
