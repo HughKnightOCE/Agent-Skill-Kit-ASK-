@@ -13,29 +13,34 @@
 
 ## 🚀 Today's Agent Intelligence
 
-> **Last Updated:** December 30, 2026
+> **Last Updated:** December 31, 2026
 
 ### 📊 Top 5 Trending Tech Stories
 
-**#2. Show HN: Websites that closed for the holidays for security reasons**
-- 🔗 [Read on HackerNews](https://www.adriankrebs.ch/blog/holiday-shutdowns/)
-- 👤 By hubraumhugo | 📈 254 points | 💬 150 comments
+**#1. ChatGPT Desktop uploads local code with training and analytics off**
+- 🔗 [Read on HackerNews](https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass)
+- 👤 By ff00rr | 📈 528 points | 💬 208 comments
 
-**#3. Fingerprinting the Terminally Online: Lies, Damned Lies, and Term=Xterm-256color [video]**
-- 🔗 [Read on HackerNews](https://media.ccc.de/v/40c3-3767-fingerprinting-the-terminally-online-lies-damned-lies-and-term-xterm-256color)
-- 👤 By ryan-c | 📈 86 points | 💬 27 comments
+**#2. Claude Sift Beacon Evidence**
+- 🔗 [Read on HackerNews](https://github.com/DavidBellamy/claude-sift-beacon-evidence)
+- 👤 By jacquesm | 📈 1076 points | 💬 391 comments
 
-**#4. Debunking the cats vs. snakes response time myth**
-- 🔗 [Read on HackerNews](https://reptilis.net/2026/12/29/debunking-the-cats-vs-snakes-response-time-myth/)
-- 👤 By pombo | 📈 46 points | 💬 32 comments
+**#3. "Good Enough" Local Inference on Mac**
+- 🔗 [Read on HackerNews](https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac/)
+- 👤 By nwcs | 📈 112 points | 💬 63 comments
 
-**#5. Who Gets the Moon's Radio Spectrum?**
-- 🔗 [Read on HackerNews](https://spectrum.ieee.org/moon-radio-spectrum)
-- 👤 By pseudolus | 📈 27 points | 💬 3 comments
+**#4. Niri 26.12 Released**
+- 🔗 [Read on HackerNews](https://lwn.net/Articles/1117144/)
+- 👤 By ndr | 📈 76 points | 💬 26 comments
+
+**#5. Researcher Used an iPhone Camera and AI to Reconstruct Sound from a Vinyl Record**
+- 🔗 [Read on HackerNews](https://petapixel.com/2026/12/28/researcher-used-an-iphone-camera-and-ai-to-reconstruct-sound-from-a-vinyl-record/)
+- 👤 By bookofjoe | 📈 45 points | 💬 16 comments
 
 
 
 > *This section is auto-updated daily with trending tech intelligence.*
+
 
 
 
