@@ -13,33 +13,34 @@
 
 ## 🚀 Today's Agent Intelligence
 
-> **Last Updated:** December 31, 2026
+> **Last Updated:** January 01, 2027
 
 ### 📊 Top 5 Trending Tech Stories
 
-**#1. ChatGPT Desktop uploads local code with training and analytics off**
-- 🔗 [Read on HackerNews](https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass)
-- 👤 By ff00rr | 📈 528 points | 💬 208 comments
+**#1. Silicon Valley's Obsession with AI Looks a Lot Like Religion (2024)**
+- 🔗 [Read on HackerNews](https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/)
+- 👤 By kordlessagain | 📈 218 points | 💬 128 comments
 
-**#2. Claude Sift Beacon Evidence**
-- 🔗 [Read on HackerNews](https://github.com/DavidBellamy/claude-sift-beacon-evidence)
-- 👤 By jacquesm | 📈 1076 points | 💬 391 comments
+**#2. The frustrations of Show HN in the AI age**
+- 🔗 [Read on HackerNews](https://timjansen.id/p/feed/post/21)
+- 👤 By tjansen | 📈 112 points | 💬 61 comments
 
-**#3. "Good Enough" Local Inference on Mac**
-- 🔗 [Read on HackerNews](https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac/)
-- 👤 By nwcs | 📈 112 points | 💬 63 comments
+**#3. localhost has automatic subdomains**
+- 🔗 [Read on HackerNews](https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/)
+- 👤 By michalc | 📈 491 points | 💬 107 comments
 
-**#4. Niri 26.12 Released**
-- 🔗 [Read on HackerNews](https://lwn.net/Articles/1117144/)
-- 👤 By ndr | 📈 76 points | 💬 26 comments
+**#4. Codex Desktop sends raw Git diffs to analytics with analytics disabled**
+- 🔗 [Read on HackerNews](https://github.com/openai/codex/issues/71902)
+- 👤 By aiunpacks | 📈 930 points | 💬 233 comments
 
-**#5. Researcher Used an iPhone Camera and AI to Reconstruct Sound from a Vinyl Record**
-- 🔗 [Read on HackerNews](https://petapixel.com/2026/12/28/researcher-used-an-iphone-camera-and-ai-to-reconstruct-sound-from-a-vinyl-record/)
-- 👤 By bookofjoe | 📈 45 points | 💬 16 comments
+**#5. Chongqing on Cyberpunk 35mm**
+- 🔗 [Read on HackerNews](https://shellzine.net/chongqing-on-cyberpunk-35mm/)
+- 👤 By zdw | 📈 33 points | 💬 5 comments
 
 
 
 > *This section is auto-updated daily with trending tech intelligence.*
+
 
 
 
